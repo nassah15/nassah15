@@ -1,8 +1,10 @@
 # Hi, I'm Hassan
 
-I'm a Civil Engineering graduate transitioning into software engineering.
+I'm a software developer focused on building practical projects to deepen my understanding of software engineering and computer science.
 
-I'm developing my software engineering and computer science fundamentals through hands-on projects, using each project as an opportunity to understand new technologies and concepts in practice.
+I enjoy exploring how software works under the hood, from low-level networking and systems programming to Python development and AI-powered applications.
+
+I learn by building, experimenting with different technologies, and solving problems through hands-on projects.
 
 ## Projects
 
